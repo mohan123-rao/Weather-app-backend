@@ -51,6 +51,6 @@ app.post('/getWeather', async (req, res) => {
   }
 })
 
-app.listen(3001, () => {
-  console.log("✅ Server running at http://localhost:3001")
-})
+// Correct
+const PORT = process.env.PORT || 10000;
+app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
